@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bm1016bm-svg.github.io/a-century-in-frame/homepage.txt
 Sitemap: https://bm1016bm-svg.github.io/a-century-in-frame/sitemap.xml
