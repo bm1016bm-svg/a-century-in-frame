@@ -1,1 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"><rect x="1" y="1" width="46" height="46" rx="3" fill="#893b32"/><path d="M8 23c5 1 8-1 9-4l-3-1c6 0 10-2 10-5 0 3 4 5 10 5l-3 1c1 3 4 5 9 4l-5 4v8h-8v-4a3 3 0 0 0-6 0v4h-8v-8z" fill="#f4ecda"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 64 64">
+  <title>微縮百年</title>
+  <rect width="64" height="64" rx="14" fill="#812F29"/>
+  <circle cx="32" cy="13" r="6" fill="#EFC084"/>
+  <path fill="#FFF4DD" d="M15 17Q32 24 49 17Q48 22 43 24V27H21V24Q16 22 15 17Z"/>
+  <path fill="#FFF4DD" d="M6 30Q15 32 21 29H43Q49 32 58 30Q57 35 51 37V40H54V54H39V48A7 7 0 0 0 25 48V54H10V40H13V37Q7 35 6 30Z"/>
+</svg>
