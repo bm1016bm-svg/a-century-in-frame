@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1600 410">
+  <!-- Coastline from the channel masthead. The left cloud bank and distant summits
+       are adapted from D-12-1-39, Wuzhishan seen from Youluoshan. -->
+  <defs>
+    <path id="island" d="M228.5,11.0 235.5,13.0 237.7,22.0 244.5,27.0 245.0,31.0 252.0,30.5 255.0,33.2 274.0,31.9 274.8,44.0 278.0,47.3 286.0,47.9 286.3,51.0 271.0,60.6 257.7,81.0 255.5,91.0 257.5,97.0 257.5,107.0 259.9,114.0 263.1,116.0 263.3,119.0 258.7,124.0 257.3,136.0 247.7,147.0 244.7,155.0 245.5,161.0 243.3,166.0 232.7,176.0 230.8,180.0 231.3,186.0 226.0,190.6 224.7,194.0 228.5,202.0 227.3,208.0 219.7,224.0 220.5,234.0 215.7,245.0 215.2,254.0 211.7,263.0 208.5,278.0 209.2,285.0 203.7,295.0 201.3,306.0 197.8,311.0 198.2,314.0 192.7,319.0 190.5,326.0 189.3,342.0 183.0,346.6 177.0,357.5 168.0,363.6 167.2,371.0 159.7,379.0 159.7,384.0 156.0,389.4 139.7,402.0 136.3,416.0 123.7,437.0 120.7,445.0 119.5,453.0 121.0,459.0 117.3,485.0 113.0,494.4 104.9,501.0 103.8,505.0 105.2,510.0 103.0,515.9 100.7,514.0 98.0,506.6 93.0,502.5 91.0,502.7 90.0,506.1 86.7,504.0 88.2,496.0 84.7,487.0 91.2,480.0 92.5,475.0 92.2,461.0 87.7,456.0 88.5,451.0 86.3,446.0 78.4,436.0 65.0,426.5 61.0,426.9 59.0,425.5 58.1,424.0 60.2,420.0 58.0,417.5 54.0,417.3 43.0,408.4 45.5,396.0 41.9,393.0 41.1,387.0 35.7,384.0 36.3,376.0 32.5,370.0 34.1,362.0 29.0,359.4 24.0,348.9 18.0,347.3 11.7,342.0 11.9,337.0 16.0,337.3 18.2,335.0 15.5,329.0 17.5,325.0 17.7,316.0 21.4,311.0 20.8,308.0 27.2,304.0 22.8,299.0 23.5,295.0 21.5,291.0 23.0,287.0 20.5,282.0 20.8,275.0 24.0,268.6 30.3,263.0 32.5,257.0 32.7,249.0 39.7,232.0 50.1,226.0 50.7,219.0 61.0,203.6 73.3,193.0 71.5,187.0 72.7,183.0 80.1,175.0 89.3,161.0 90.0,154.6 99.3,145.0 107.8,125.0 112.0,121.7 117.3,123.0 118.0,114.6 124.0,114.3 129.2,110.0 133.5,100.0 131.8,95.0 132.7,91.0 142.3,82.0 153.0,60.6 158.0,55.7 168.0,52.3 183.0,42.7 194.0,42.3 208.0,35.8 212.0,38.1 211.3,33.0 206.9,31.0 210.7,24.0 219.6,14.0 228.5,11.0Z"/>
+    <use id="near-island" xlink:href="#island" transform="translate(486 35) scale(1.10)"/>
+    <use id="mid-island" xlink:href="#island" transform="translate(606 60) scale(1.08)"/>
+    <use id="far-island" xlink:href="#island" transform="translate(726 83) scale(1.06)"/>
+    <mask id="coasts" maskUnits="userSpaceOnUse" x="0" y="0" width="1600" height="410">
+      <g fill="white"><use xlink:href="#far-island"/><use xlink:href="#mid-island"/><use xlink:href="#near-island"/></g>
+    </mask>
+    <linearGradient id="far-ink" x2=".18" y2="1">
+      <stop stop-color="#e7e0d3"/><stop offset=".68" stop-color="#d0c4b1"/>
+    </linearGradient>
+    <linearGradient id="mid-ink" x2=".18" y2="1">
+      <stop stop-color="#dcd3c2"/><stop offset=".75" stop-color="#c4b79f"/>
+    </linearGradient>
+    <linearGradient id="near-ink" x2=".18" y2="1">
+      <stop stop-color="#d1c8b6"/><stop offset=".6" stop-color="#c1b59e"/><stop offset="1" stop-color="#b6a78e"/>
+    </linearGradient>
+    <pattern id="grain" width="5.4" height="4.8" patternUnits="userSpaceOnUse" patternTransform="rotate(-18)">
+      <circle cx="1.2" cy="1.2" r=".54" fill="#776a54"/>
+    </pattern>
+    <pattern id="cut-lines" width="5.5" height="5.5" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+      <path d="M0 0v5.5" fill="none" stroke="#f8f0df" stroke-width="1.05"/>
+    </pattern>
+
+    <!-- A single contour registers the same ink band across the paper and all three islands. -->
+    <path id="cloud-bank" d="M-12 205Q20 201 62 205T133 201Q166 202 195 205T263 205Q296 201 335 208
+      Q363 213 395 223T461 233Q493 239 525 253Q566 266 603 270
+      C671 282 708 273 762 268S861 253 919 247Q967 243 1010 232
+      Q1055 218 1093 219T1174 211Q1207 201 1237 201Q1269 200 1293 188
+      Q1309 181 1321 185L1339 192Q1354 194 1372 183Q1390 172 1404 178L1424 187
+      Q1437 190 1447 182Q1462 171 1478 179L1493 190Q1503 197 1518 198T1567 201L1612 194V430H-12Z"/>
+    <path id="middle-ridge" d="M-12 238Q44 240 83 249L133 260Q159 259 189 271Q221 283 249 284
+      T313 296Q359 309 402 317Q456 329 499 328Q549 330 597 336
+      C672 344 712 329 772 320S879 312 930 290Q979 269 1022 271
+      Q1054 274 1087 263L1146 247Q1176 244 1196 239Q1225 228 1251 235
+      L1279 241Q1309 247 1335 239T1404 215Q1436 204 1461 211L1496 221
+      Q1521 226 1543 222L1612 199V430H-12Z"/>
+    <path id="fore-ridge" d="M-12 281Q42 291 89 312T181 342Q228 358 288 365
+      Q320 365 362 378Q426 399 498 401C590 409 654 398 718 393
+      S832 379 904 374Q959 371 1008 354Q1055 337 1092 336Q1142 339 1174 321
+      L1228 293Q1260 280 1288 279Q1319 279 1343 265Q1378 246 1407 253
+      L1434 260Q1460 264 1482 259Q1518 250 1545 253Q1572 255 1612 239V430H-12Z"/>
+    <path id="near-slope" d="M-8 336Q42 346 89 367Q123 380 161 386T250 412H-8Z
+      M1004 425Q1060 406 1111 400T1206 376Q1245 359 1271 358T1338 342
+      Q1379 324 1419 322Q1449 321 1481 305Q1516 289 1547 291Q1570 293 1612 273V429Z"/>
+  </defs>
+  <g>
+    <use xlink:href="#far-island" fill="url(#far-ink)"/>
+    <use xlink:href="#mid-island" fill="url(#mid-ink)"/>
+    <use xlink:href="#near-island" fill="url(#near-ink)"/>
+    <use xlink:href="#near-island" fill="url(#grain)" opacity=".25"/>
+  </g>
+
+  <!-- The pale cuts follow the long cloud shelf into the second impression. -->
+  <g mask="url(#coasts)">
+    <path fill="#f3ecdf" opacity=".22" d="M371 219Q421 223 478 220T568 214
+      Q619 211 661 200Q704 187 744 189T826 179Q859 168 894 172T947 169
+      Q977 161 1018 164L1071 163Q1028 170 991 170Q950 173 910 181T840 187
+      Q790 198 745 197T660 208Q604 223 553 223T455 228Z"/>
+    <path d="M477 216Q541 220 600 208T693 191M717 190Q758 193 797 185M830 183Q876 168 908 174"
+      fill="none" stroke="#f4eddf" opacity=".40" stroke-width="1.15"/>
+  </g>
+  <use xlink:href="#cloud-bank" fill="#e4dccb" opacity=".83"/>
+  <use xlink:href="#cloud-bank" mask="url(#coasts)" fill="#c2b59e" opacity=".44"/>
+  <g fill="none" stroke="#b3a58d" stroke-width="1.1" opacity=".53">
+    <path d="M-8 222Q39 216 95 220T198 219M220 220Q299 213 341 222T423 241"/>
+    <path d="M294 226Q337 224 368 233M471 249Q509 261 552 270T630 281"/>
+    <path d="M649 282Q710 286 770 274T892 255Q928 252 956 246"/>
+    <path d="M1160 224Q1201 211 1238 212M1300 202Q1320 194 1335 201M1373 200Q1396 187 1410 193"/>
+  </g>
+
+  <use xlink:href="#middle-ridge" fill="#d0c5b0"/>
+  <use xlink:href="#middle-ridge" fill="#b6a78d" mask="url(#coasts)" opacity=".36"/>
+  <path fill="url(#grain)" opacity=".43" d="M-12 238Q44 240 83 249L133 260Q159 259 189 271Q221 283 249 284T313 296
+    Q359 309 402 317Q456 329 499 328Q549 330 597 336C672 344 712 329 772 320S879 312 930 290
+    Q979 269 1022 271Q1054 274 1087 263L1146 247Q1091 278 1038 283T941 301
+    Q877 324 809 327C714 335 676 360 594 352Q545 345 499 346T387 335Q314 317 248 312
+    T128 285Q62 266-12 268Z"/>
+  <g fill="none" stroke="#f4eddd" stroke-width="1.35" opacity=".74">
+    <path d="M12 258Q69 261 108 276T200 301Q237 311 271 311M313 322Q359 334 401 339"/>
+    <path d="M463 346C528 345 559 358 615 358S723 341 775 334Q809 329 830 328"/>
+    <path d="M741 347Q786 337 820 336T886 325M889 320Q927 311 959 296T1047 281"/>
+    <path d="M1211 253Q1243 246 1267 254T1336 256M1372 240Q1411 218 1452 223"/>
+  </g>
+
+  <use xlink:href="#fore-ridge" fill="#baad95"/>
+  <use xlink:href="#fore-ridge" fill="url(#grain)" opacity=".45"/>
+  <use xlink:href="#near-slope" fill="#978a72"/>
+  <use xlink:href="#near-slope" fill="url(#cut-lines)" opacity=".38"/>
+  <path fill="#776b58" d="M-6 369Q41 381 85 395L137 414H-6Z
+    M1300 415Q1340 398 1374 392Q1437 383 1483 366Q1516 354 1547 350L1608 330V416Z"/>
+  <g fill="none" stroke="#7e715b" stroke-width=".9" opacity=".54">
+    <path d="M-10 304Q52 317 98 335M129 345Q179 362 228 371T320 386"/>
+    <path d="M961 389Q1018 372 1055 363T1122 351M1153 337Q1197 308 1236 300"/>
+    <path d="M1288 295Q1319 292 1352 276T1413 266M1431 276Q1466 281 1492 269"/>
+  </g>
+</svg>
